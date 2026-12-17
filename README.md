@@ -16,6 +16,8 @@ Ward-Beck Systems M562C, 1985|18. Wiki page: [M562C on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1985 - M562C - M462C562C - P030 - SA14-109A 1-1.jpg](MANUALS/1985%20-%20M562C%20-%20M462C562C%20-%20P030%20-%20SA14-109A%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
